@@ -1,11 +1,11 @@
 ===================================================
      PROPERTY MANAGEMENT SYSTEM SUMMARY REPORT    
 ===================================================
- Total Properties Registered : 5
- Occupied / Rented Units     : 1
- Vacant Units                : 4
- Occupancy Rate              : 20.00%
- Total Active Tenants        : 1
- Monthly Expected Revenue    : $2000.00
- Total Collections Logged    : $0.00
+ Total Properties Registered : 20
+ Occupied / Rented Units     : 7
+ Vacant Units                : 13
+ Occupancy Rate              : 35.00%
+ Total Active Tenants        : 7
+ Monthly Expected Revenue    : $23500.00
+ Total Collections Logged    : $8200.00
 ===================================================
