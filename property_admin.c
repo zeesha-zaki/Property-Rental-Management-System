@@ -23,6 +23,7 @@ void addProperty(Property properties[], int *pCount) {
     
     getStringInput("Enter Address: ", newProp.address, MAX_STR);
     
+//Needed to run the loop atleast once.
     do {
         newProp.monthlyRent = getFloatInput("Enter Monthly Rent ($): ");
         if (newProp.monthlyRent <= 0) {

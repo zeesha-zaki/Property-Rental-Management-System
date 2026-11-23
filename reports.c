@@ -21,7 +21,7 @@ void sortPropertiesByRent(Property properties[], int pCount) {
     printf("\n[SUCCESS] Properties sorted by monthly rent (Highest -> Lowest).\n");
     displayAllProperties(properties, pCount);
 }
-
+//Display All Properties Under Our Budget
 void searchPropertiesByBudget(const Property properties[], int pCount) {
     if (pCount == 0) {
         printf("\n[INFO] No properties available to filter.\n");

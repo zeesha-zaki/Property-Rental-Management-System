@@ -1,11 +1,15 @@
 /*Application Main Driver Menu and Input Sanitization Helpers*/
 #include "rental_system.h"
 
+//Discards every character left in the input buffer up to the next newline.
 void clearBuffer(void) {
     int c;
     while ((c = getchar()) != '\n' && c != EOF);
 }
 
+/* Displays a prompt and reads a line of text (name, address, phone, date).
+fgets limits the input to maxLen characters so the array cannot overflow.
+The trailing newline is removed, and any extra characters are discarded. */
 void getStringInput(const char *prompt, char *output, int maxLen) {
     printf("%s", prompt);
     if (fgets(output, maxLen, stdin) != NULL) {
@@ -18,6 +22,7 @@ void getStringInput(const char *prompt, char *output, int maxLen) {
     }
 }
 
+//Displays a prompt and reads an integer. Keeps asking until the user types a valid whole number
 int getIntInput(const char *prompt) {
     int val;
     while (1) {
@@ -32,6 +37,7 @@ int getIntInput(const char *prompt) {
     }
 }
 
+//Displays a prompt and reads a decimal number. Keeps asking until a valid number is entered
 float getFloatInput(const char *prompt) {
     float val;
     while (1) {

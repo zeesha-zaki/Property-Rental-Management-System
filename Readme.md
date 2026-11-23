@@ -6,7 +6,7 @@ A modular multi-file application developed in C for the **CS-115 Computer Progra
 - `rental_system.h` & `auth.c` & `property_admin.c`: Saad Tariq
 - `tenant_mgmt.c`: Zeesha Zaki
 - `payment_mgmt.c`: Ahsan Jawed
-- `reports.c` & `main.c` & `Makefile`: Abiha Laeeq
+- `reports.c` & `main.c`: Abiha Laeeq
 
 ## Compilation and Running
 

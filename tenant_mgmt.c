@@ -1,4 +1,4 @@
-/*Implemented by Student 2*/
+//To Manage Tenant Related Operations
 #include "rental_system.h"
 
 void addTenant(Tenant tenants[], int *tCount, Property properties[], int pCount) {

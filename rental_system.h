@@ -6,7 +6,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <ctype.h>
-
+//Setting Limit
 #define MAX_PROPERTIES 100
 #define MAX_TENANTS 100
 #define MAX_PAYMENTS 200
@@ -38,29 +38,29 @@ typedef struct {
     char status[20]; // "Paid" or "Pending"
 } Payment;
 
-// Utility Input Functions (Student 4)
+// Utility Input Functions
 void clearBuffer(void);
 void getStringInput(const char *prompt, char *output, int maxLen);
 int getIntInput(const char *prompt);
 float getFloatInput(const char *prompt);
 
-// Authentication Module (Student 1)
+// Authentication Module
 int loginSystem(void);
 
-// Property Module (Student 1)
+// Property Module
 void addProperty(Property properties[], int *pCount);
 void displayAllProperties(const Property properties[], int pCount);
 void savePropertiesToFile(const Property properties[], int pCount);
 void loadPropertiesFromFile(Property properties[], int *pCount);
 
-// Tenant Module (Student 2)
+// Tenant Module
 void addTenant(Tenant tenants[], int *tCount, Property properties[], int pCount);
 void displayAllTenants(const Tenant tenants[], int tCount);
 void searchTenantByName(const Tenant tenants[], int tCount);
 void saveTenantsToFile(const Tenant tenants[], int tCount);
 void loadTenantsFromFile(Tenant tenants[], int *tCount);
 
-// Update, Delete & Payment Module (Student 3)
+// Update, Delete & Payment Module
 void updatePropertyDetails(Property properties[], int pCount);
 void deletePropertyRecord(Property properties[], int *pCount, Tenant tenants[], int *tCount);
 void processRentPayment(Payment payments[], int *payCount, const Tenant tenants[], int tCount,
@@ -69,7 +69,7 @@ void savePaymentsToFile(const Payment payments[], int payCount);
 void loadPaymentsFromFile(Payment payments[], int *payCount);
 void viewPaymentHistory(const Payment payments[], int payCount, const Tenant tenants[], int tCount);
 
-// Reports & Sorting Module (Student 4)
+// Reports & Sorting Module
 void sortPropertiesByRent(Property properties[], int pCount);
 void searchPropertiesByBudget(const Property properties[], int pCount);
 void generateSummaryReport(const Property properties[], int pCount, const Tenant tenants[], int tCount, const Payment payments[], int payCount);
